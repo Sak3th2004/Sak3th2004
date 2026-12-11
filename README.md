@@ -197,7 +197,9 @@ const saketh = {
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| Jenkins | Starting Dec 2026 | 🔜 |
+| [Jenkins OpenTelemetry Plugin](https://github.com/jenkinsci/opentelemetry-plugin) | [Reproduced and root-caused #1290 (OTLP endpoint path)](https://github.com/jenkinsci/opentelemetry-plugin/issues/1290#issuecomment-7579356802) | 💬 In discussion |
+| [CrispyWaffle](https://github.com/guibranco/CrispyWaffle) | [#881 Fix inverted logic in `ExtractQuerystring`](https://github.com/guibranco/CrispyWaffle/pull/881) | ✅ Merged |
+| [CrispyWaffle](https://github.com/guibranco/CrispyWaffle) | [#882 Replace XXXX placeholders with proper return descriptions](https://github.com/guibranco/CrispyWaffle/pull/882) | ✅ Merged |
 
 </div>
 
